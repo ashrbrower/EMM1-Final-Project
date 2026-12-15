@@ -4,6 +4,8 @@ For Big Data Tools and Techniques, Fall 2026
 # Notes/Observations
 I ran all components on my local machine via Docker (Cassandra, Neo4j, MinIO, and Kafka). I manually uploaded .csvs to MinIO locally. I did not work extensively with the logging portion of the project. If anything, it's a barebones presentation of the final project. Since I am not a software engineer (I'm more math-oriented), I spent most of my time analyzing LLM output, learning what each piece does. I felt it was more important to approach this project from the perspective of learning how a pipeline like this works, with all of these separate pieces communicating with each other, than it was to focus on a grade. I hope you'll agree.
 
+I chose to work in a Jupyter Notebook environment. The main file is projectnotebook.ipynb. The supplemental notebooks are all related to running Kafka to simulate a streaming service. I uploaded my docker-compose.yaml file as-is, as there is no sensitive data contained within (as I ran everything on my local machine).
+
 ## Header Inspection Outputs
 
 PS E:\School\Rowan\Big Data Tools and Techniques\Final Project\E-MM1> Get-Content datasets\e-mm1_100m\infos\image.csv -Head 5
