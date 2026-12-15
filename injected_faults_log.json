@@ -1,0 +1,1150 @@
+[
+  {
+    "rating_id": "rat_2",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_109",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_155",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_157",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_265",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_347",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_361",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_382",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_249",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_466",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_512",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_572",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_580",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_618",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_623",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_698",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_300",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_932",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_941",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_986",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_998",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1008",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1095",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1096",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1100",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1134",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1274",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1338",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_1357",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1372",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1375",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1391",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_1517",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1628",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_555",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_1696",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1810",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1831",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1917",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_619",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_781",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_26",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2071",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2122",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2148",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1622",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_1393",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_876",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2272",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2301",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2316",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2319",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2365",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2478",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_845",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2504",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2522",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2571",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2572",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1141",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2636",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2665",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2679",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2682",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1287",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2750",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2759",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_1503",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2801",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2802",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2827",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2841",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2378",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_1833",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2953",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_471",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_3047",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_3099",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3108",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3127",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1237",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_3210",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_3222",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3228",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3268",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3300",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3354",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3361",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3402",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3422",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_3508",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2982",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_3608",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_3634",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_3648",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2249",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_3764",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3829",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3476",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_3905",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3942",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3960",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_3976",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3988",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_4008",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4046",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4071",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2090",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4211",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_4014",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4250",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4254",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4306",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3010",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4386",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_4444",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4453",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4605",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4654",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4686",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1690",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4776",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4193",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_1988",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4785",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4848",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4891",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4205",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4947",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_4972",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5061",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_5085",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_5105",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_1979",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4313",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_691",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5247",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5249",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_1246",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5309",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_1015",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_677",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5421",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_5473",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2061",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5550",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_5563",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4553",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5636",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_5690",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_5707",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_5697",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5771",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5782",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_5795",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_5824",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_5854",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5895",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_5900",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5655",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6028",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_4945",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6055",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_6100",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_6148",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2138",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6248",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_6318",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2536",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6399",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_6405",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_6417",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_6517",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_3869",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6532",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5457",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_4923",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6574",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_2869",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6740",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_6876",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1511",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6902",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_6921",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_6923",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_5222",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2288",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6974",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_37",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_3114",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7002",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_926",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7058",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_6800",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7072",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7115",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7118",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7180",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7189",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_1955",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7313",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_7370",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_7400",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3204",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7474",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_6457",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7495",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7582",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7646",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7686",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7716",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7744",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_7750",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7753",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7788",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7828",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_7866",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2650",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_7943",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_2292",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6737",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_5697",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8212",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_4139",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8220",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_8259",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_8261",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2425",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8293",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_8323",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_8366",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_8410",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_8422",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_8457",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_8470",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_8472",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_8480",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_6487",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8540",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2509",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8622",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_7653",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8660",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_8664",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_8036",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8769",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_8836",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_2103",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_1735",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8922",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_546",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_8932",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_8966",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_8969",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_8971",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_8987",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9019",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9022",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9028",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9074",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9083",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9113",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9143",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9155",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9194",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_3145",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_9270",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_7211",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_9311",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9359",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9368",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9373",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9375",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_1481",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_908",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_6580",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_2008",
+    "reason": "exact_duplicate"
+  },
+  {
+    "rating_id": "rat_9506",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9516",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9642",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9677",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9704",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9772",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9800",
+    "reason": "missing_field"
+  },
+  {
+    "rating_id": "rat_9879",
+    "reason": "invalid_rating_code"
+  },
+  {
+    "rating_id": "rat_9947",
+    "reason": "unknown_id"
+  },
+  {
+    "rating_id": "rat_9955",
+    "reason": "invalid_rating_code"
+  }
+]
