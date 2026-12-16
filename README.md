@@ -6,6 +6,8 @@ I ran all components on my local machine via Docker (Cassandra, Neo4j, MinIO, an
 
 I chose to work in a Jupyter Notebook environment. The main file is projectnotebook.ipynb. The supplemental notebooks are all related to running Kafka to simulate a streaming service. I uploaded my docker-compose.yaml file as-is, as there is no sensitive data contained within (as I ran everything on my local machine).
 
+My project, in general, adheres to an **ELT pipeline** - I first extract and load the .csvs into the notebook, then do all of the transformations - i.e. Parquet conversions, Gold transformations, etc. Do note however that validate_media.py follows an ETL flow, as does my Kafka streaming service; for Kafka, live events get extracted from judgments.raw, validated, deduplicated, and routed before being loaded into the streaming databases (Cassandra/Neo4J). Aggregating these later return to an ELT formula.
+
 ## Header Inspection Outputs
 
 PS E:\School\Rowan\Big Data Tools and Techniques\Final Project\E-MM1> Get-Content datasets\e-mm1_100m\infos\image.csv -Head 5
